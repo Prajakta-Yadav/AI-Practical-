@@ -23,3 +23,4 @@ tsp(Start,MinCost) :-
         ),
       Costs),
     min_list(Costs,MinCost).
+
